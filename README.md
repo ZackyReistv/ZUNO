@@ -20,11 +20,19 @@ partidas de esporte. Tudo roda **no seu computador**: nada é enviado para a nuv
 1. Clique em **[Baixar o ZUNO.exe](https://github.com/ZackyReistv/ZUNO/releases/latest/download/ZUNO.exe)** (~500 MB).
 2. Coloque onde quiser (Área de Trabalho, Downloads, pendrive…) e dê dois cliques.
 3. Na **1ª vez** aparece "Preparando o ZUNO…" por alguns segundos. Depois ele abre direto.
+4. Clique em **Entrar com Google**, escolha a sua conta no navegador e volte ao ZUNO.
+5. Cole o **código de ativação** que veio na compra (`ZUNO-XXXX-XXXX`) → **Ativar**. Pronto: nas próximas
+   vezes ele abre direto, e em outro PC é só entrar com a mesma conta Google.
+
+> O ZUNO nunca vê nem guarda a sua senha: o login é feito pelo próprio Google. Precisa de internet de vez em
+> quando para confirmar a conta (funciona até 7 dias offline). Se aparecer "O Google não verificou este app",
+> clique em **Avançado → Acessar ZUNO**.
 
 > **Aviso do Windows ("O Windows protegeu o computador")**: o ZUNO não tem assinatura digital paga.
 > Clique em **Mais informações → Executar assim mesmo**.
 
-**Requisitos:** Windows 10 ou 11 (64 bits) · ~1,5 GB livres no disco C: · 8 GB de RAM ou mais.
+**Requisitos:** Windows 10 ou 11 (64 bits) · ~1,5 GB livres no disco C: · 8 GB de RAM ou mais ·
+uma conta Google e o código de ativação.
 Uma placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (achada sozinha).
 
 **Para remover:** apague o `ZUNO.exe` e a pasta `%LOCALAPPDATA%\ZUNO`.

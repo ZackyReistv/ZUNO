@@ -5,6 +5,12 @@ COMO USAR
 1. Coloque o ZUNO.exe onde quiser (Área de Trabalho, Downloads, pendrive...) e dê dois cliques.
 2. Na PRIMEIRA vez aparece "Preparando o ZUNO..." por alguns segundos (até 1 minuto em PCs
    mais lentos). Nas próximas vezes ele abre direto.
+3. Clique em "Entrar com Google": o navegador abre, escolha a sua conta e volte ao ZUNO.
+4. Cole o CÓDIGO DE ATIVAÇÃO que você recebeu na compra (formato ZUNO-XXXX-XXXX) e clique em Ativar.
+   O código fica ligado à sua conta Google: nas próximas vezes o ZUNO abre direto.
+   - Precisa de internet de vez em quando para confirmar a conta (funciona até 7 dias sem internet).
+   - Em outro PC, é só entrar com a mesma conta Google.
+   - Se aparecer "O Google não verificou este app", clique em "Avançado" e em "Acessar ZUNO".
 
 AVISO DO WINDOWS ("O Windows protegeu o computador")
 O ZUNO não tem assinatura digital paga, então o Windows SmartScreen pode avisar na primeira vez.
