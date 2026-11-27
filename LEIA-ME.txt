@@ -12,6 +12,10 @@ COMO USAR
    - Em outro PC, é só entrar com a mesma conta Google.
    - Se aparecer "O Google não verificou este app", clique em "Avançado" e em "Acessar ZUNO".
 
+ATUALIZAÇÕES
+Quando sair uma versão nova, o ZUNO avisa ao abrir, mostra as novidades e se atualiza sozinho
+(botão "Atualizar agora" e depois "Reiniciar agora"). O botão ⟳ no topo verifica na hora.
+
 AVISO DO WINDOWS ("O Windows protegeu o computador")
 O ZUNO não tem assinatura digital paga, então o Windows SmartScreen pode avisar na primeira vez.
 Clique em "Mais informações" e depois em "Executar assim mesmo".

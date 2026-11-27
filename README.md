@@ -35,6 +35,9 @@ partidas de esporte. Tudo roda **no seu computador**: nada é enviado para a nuv
 uma conta Google e o código de ativação.
 Uma placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (achada sozinha).
 
+**Atualizações:** quando sair uma versão nova, o próprio ZUNO avisa, mostra as novidades e se atualiza
+(botão **Atualizar agora**). O botão **⟳** no topo verifica na hora.
+
 **Para remover:** apague o `ZUNO.exe` e a pasta `%LOCALAPPDATA%\ZUNO`.
 
 **Deu problema ou ficou lento?** No painel ATIVIDADE, clique em **Abrir pasta de logs** e mande os
