@@ -29,11 +29,17 @@ Uma placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (
 
 **Para remover:** apague o `ZUNO.exe` e a pasta `%LOCALAPPDATA%\ZUNO`.
 
+**Deu problema ou ficou lento?** No painel ATIVIDADE, clique em **Abrir pasta de logs** e mande os
+arquivos para quem te passou o ZUNO. Eles mostram o PC, os tempos de cada etapa e os erros.
+O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
+
 ## O que ele faz
 
 ### 🎮 Gameplay
 - **Vídeos e lives finalizadas**
   - Escolha um vídeo do PC ou cole o link (vídeo, replay ou live).
+  - Ao colar o link, o ZUNO mostra as **resoluções que o vídeo tem** (4K, 1080p, 720p, 480p…),
+    com o tamanho de cada uma, para você escolher.
   - Se a live ainda estiver no ar, dá para pegar só os **últimos N minutos**.
 - **Acompanhamento de lives**: fica de olho na live e **exporta os cortes sozinho** enquanto ela acontece.
 - **Só a voz do streamer**

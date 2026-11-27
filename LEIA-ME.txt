@@ -19,6 +19,12 @@ O QUE PRECISA
 - Internet: só para baixar vídeos por link e, na 1ª vez, os modelos de transcrição maiores
   (o modelo "Rápido" já vem dentro do app e funciona sem internet).
 
+SE DER ALGUM PROBLEMA (OU FICAR LENTO)
+No painel ATIVIDADE, clique em "Abrir pasta de logs" e mande os arquivos dessa pasta para quem
+te passou o ZUNO. Eles mostram o seu PC (processador, memória, placa de vídeo, monitor), quanto tempo
+cada etapa levou e os erros. O seu nome de usuário do Windows não aparece. Nada é enviado sozinho.
+(A pasta é %LOCALAPPDATA%\ZUNO\logs)
+
 ONDE FICAM OS CORTES
 Por padrão em Documentos\ZUNO (dá para trocar em "Pasta de saída").
 
