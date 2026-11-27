@@ -1,0 +1,27 @@
+ZUNO — cortes verticais de lives e vídeos, tudo no seu PC
+=========================================================
+
+COMO USAR
+1. Coloque o ZUNO.exe onde quiser (Área de Trabalho, Downloads, pendrive...) e dê dois cliques.
+2. Na PRIMEIRA vez aparece "Preparando o ZUNO..." por alguns segundos (até 1 minuto em PCs
+   mais lentos). Nas próximas vezes ele abre direto.
+
+AVISO DO WINDOWS ("O Windows protegeu o computador")
+O ZUNO não tem assinatura digital paga, então o Windows SmartScreen pode avisar na primeira vez.
+Clique em "Mais informações" e depois em "Executar assim mesmo".
+
+O QUE PRECISA
+- Windows 10 ou 11, 64 bits.
+- Uns 1,5 GB livres no disco C: (o app é preparado em %LOCALAPPDATA%\ZUNO).
+- 8 GB de RAM ou mais (recomendado).
+- Placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (achada sozinha).
+  Sem placa compatível, o ZUNO usa o processador.
+- Internet: só para baixar vídeos por link e, na 1ª vez, os modelos de transcrição maiores
+  (o modelo "Rápido" já vem dentro do app e funciona sem internet).
+
+ONDE FICAM OS CORTES
+Por padrão em Documentos\ZUNO (dá para trocar em "Pasta de saída").
+
+PARA REMOVER
+Apague o ZUNO.exe e a pasta %LOCALAPPDATA%\ZUNO
+(cole esse endereço na barra do Explorador de Arquivos).
