@@ -41,7 +41,9 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
   - Ao colar o link, o ZUNO mostra as **resoluções que o vídeo tem** (4K, 1080p, 720p, 480p…),
     com o tamanho de cada uma, para você escolher.
   - Se a live ainda estiver no ar, dá para pegar só os **últimos N minutos**.
-- **Acompanhamento de lives**: fica de olho na live e **exporta os cortes sozinho** enquanto ela acontece.
+- **Acompanhamento de lives**
+  - **Pesquise lives no ar** no YouTube, na Twitch e no Kick.
+  - Acompanhe **até 4 ao mesmo tempo**: o ZUNO **exporta os cortes sozinho** enquanto elas acontecem.
 - **Só a voz do streamer**
   - Separa a voz dele das vozes do jogo e dos NPCs.
   - Analisa o **jeito de falar dele**: grito, empolgação, risada, análise e opinião.
