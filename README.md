@@ -21,7 +21,8 @@ partidas de esporte. Tudo roda **no seu computador**: nada é enviado para a nuv
 2. Coloque onde quiser (Área de Trabalho, Downloads, pendrive…) e dê dois cliques.
 3. Na **1ª vez** aparece "Preparando o ZUNO…" por alguns segundos. Depois ele abre direto.
 4. Clique em **Entrar com Google**, escolha a sua conta no navegador e volte ao ZUNO.
-5. Cole o **código de ativação** que veio na compra (`ZUNO-XXXX-XXXX`) → **Ativar**. Pronto: nas próximas
+5. Escolha o seu **nome de usuário**, cole o **código de ativação** que veio na compra (`ZUNO-XXXX-XXXX`)
+   → **Ativar**. Pronto: nas próximas
    vezes ele abre direto, e em outro PC é só entrar com a mesma conta Google.
 
 > O ZUNO nunca vê nem guarda a sua senha: o login é feito pelo próprio Google. Precisa de internet de vez em
