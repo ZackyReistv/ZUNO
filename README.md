@@ -21,11 +21,11 @@ partidas de esporte. Tudo roda **no seu computador**: nada é enviado para a nuv
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="videos/ZUNO-apresentacao.mp4"><img src="imagens/apresentacao.png" alt="Vídeo de apresentação do ZUNO"></a>
+      <a href="https://github.com/ZackyReistv/ZUNO/raw/main/videos/ZUNO-apresentacao.mp4"><img src="imagens/apresentacao.png" alt="Vídeo de apresentação do ZUNO"></a>
       <br><b>Vídeo de apresentação</b> · 1:18
     </td>
     <td align="center" width="50%">
-      <a href="videos/ZUNO-tutorial.mp4"><img src="imagens/tutorial.png" alt="Tutorial: como usar o ZUNO"></a>
+      <a href="https://github.com/ZackyReistv/ZUNO/raw/main/videos/ZUNO-tutorial.mp4"><img src="imagens/tutorial.png" alt="Tutorial: como usar o ZUNO"></a>
       <br><b>Tutorial: como usar</b> · 1:31
     </td>
   </tr>
