@@ -112,3 +112,11 @@ Uma janela só, com a prévia 9:16 ao vivo.
 ---
 <sub>Este repositório é só para downloads. Cada versão nova aparece em
 <a href="https://github.com/ZackyReistv/ZUNO/releases">Releases</a> com as novidades.</sub>
+
+https://github.com/user-attachments/assets/6aca8ff3-a403-4be4-9576-72a7437cc9f7
+https://github.com/user-attachments/assets/1e23c130-fd66-4009-8fb2-5b5e1058652d
+
+
+
+
+
