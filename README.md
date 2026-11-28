@@ -18,18 +18,13 @@ partidas de esporte. Tudo roda **no seu computador**: nada é enviado para a nuv
 
 ## Veja o ZUNO funcionando
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/ZackyReistv/ZUNO/raw/main/videos/ZUNO-apresentacao.mp4"><img src="imagens/apresentacao.png" alt="Vídeo de apresentação do ZUNO"></a>
-      <br><b>Vídeo de apresentação</b> · 1:18
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/ZackyReistv/ZUNO/raw/main/videos/ZUNO-tutorial.mp4"><img src="imagens/tutorial.png" alt="Tutorial: como usar o ZUNO"></a>
-      <br><b>Tutorial: como usar</b> · 1:31
-    </td>
-  </tr>
-</table>
+**Vídeo de apresentação** · 1:18
+
+https://github.com/user-attachments/assets/6aca8ff3-a403-4be4-9576-72a7437cc9f7
+
+**Tutorial: como usar** · 1:31
+
+https://github.com/user-attachments/assets/1e23c130-fd66-4009-8fb2-5b5e1058652d
 
 ## Como instalar
 1. Clique em **[Baixar o ZUNO.exe](https://github.com/ZackyReistv/ZUNO/releases/latest/download/ZUNO.exe)** (~500 MB).
@@ -112,11 +107,3 @@ Uma janela só, com a prévia 9:16 ao vivo.
 ---
 <sub>Este repositório é só para downloads. Cada versão nova aparece em
 <a href="https://github.com/ZackyReistv/ZUNO/releases">Releases</a> com as novidades.</sub>
-
-https://github.com/user-attachments/assets/6aca8ff3-a403-4be4-9576-72a7437cc9f7
-https://github.com/user-attachments/assets/1e23c130-fd66-4009-8fb2-5b5e1058652d
-
-
-
-
-
