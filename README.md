@@ -8,7 +8,12 @@
   <a href="https://github.com/ZackyReistv/ZUNO/releases/latest/download/ZUNO.exe"><b>⬇ Baixar o ZUNO.exe</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/ZackyReistv/ZUNO/releases">Todas as versões e novidades</a>
+  &nbsp;·&nbsp;
+  <a href="https://zunoapp.github.io">Site do ZUNO</a>
 </p>
+
+<p align="center">🎁 <b>Teste grátis</b>: 2 análises em Gameplay e 2 em Esportes, sem prazo.
+<a href="https://wa.me/5581982551190?text=Ol%C3%A1!%20Quero%20uma%20key%20de%20teste%20gr%C3%A1tis%20do%20ZUNO%20%F0%9F%8E%81">Peça a sua key de teste</a>.</p>
 
 ---
 
@@ -32,8 +37,9 @@ https://github.com/user-attachments/assets/1e23c130-fd66-4009-8fb2-5b5e1058652d
 3. Na **1ª vez** aparece "Preparando o ZUNO…" por alguns segundos. Depois ele abre direto.
 4. Clique em **Entrar com Google**, escolha a sua conta no navegador e volte ao ZUNO.
 5. Escolha o seu **nome de usuário**, cole o **código de ativação** que veio na compra (`ZUNO-XXXX-XXXX`)
-   → **Ativar**. Pronto: nas próximas
+   ou a sua **key de teste grátis** (`TESTE-XXXX-XXXX`) → **Ativar**. Pronto: nas próximas
    vezes ele abre direto, e em outro PC é só entrar com a mesma conta Google.
+   Gostou do teste? Cole a key de compra no aviso do próprio app: libera tudo na mesma conta.
 
 > O ZUNO nunca vê nem guarda a sua senha: o login é feito pelo próprio Google. Precisa de internet de vez em
 > quando para confirmar a conta (funciona até 7 dias offline). Se aparecer "O Google não verificou este app",
@@ -43,7 +49,7 @@ https://github.com/user-attachments/assets/1e23c130-fd66-4009-8fb2-5b5e1058652d
 > Clique em **Mais informações → Executar assim mesmo**.
 
 **Requisitos:** Windows 10 ou 11 (64 bits) · ~1,5 GB livres no disco C: · 8 GB de RAM ou mais ·
-uma conta Google e o código de ativação.
+uma conta Google e o código de ativação (ou uma key de teste grátis).
 Uma placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (achada sozinha).
 
 **Atualizações:** quando sair uma versão nova, o próprio ZUNO avisa, mostra as novidades e se atualiza
