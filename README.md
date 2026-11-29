@@ -9,7 +9,7 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/ZackyReistv/ZUNO/releases">Todas as versões e novidades</a>
   &nbsp;·&nbsp;
-  <a href="https://zunoapp.github.io">Site do ZUNO</a>
+  <a href="https://zunoclips.github.io">Site do ZUNO</a>
 </p>
 
 <p align="center">🎁 <b>Teste grátis</b>: 2 análises em Gameplay e 2 em Esportes, sem prazo.
