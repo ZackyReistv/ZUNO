@@ -85,12 +85,17 @@ Futebol, basquete, tênis, golfe, vôlei e outros.
   - Um vídeo só com os melhores lances da partida, escolhidos por **sensibilidade**.
   - Formato 16:9 ou 9:16.
   - Também acompanha uma live e monta o compilado quando ela termina.
-- **Desfoque automático** do placar, do logo da emissora e da webcam dos narradores.
+- **Desfoque automático** do placar, do logo da emissora e da webcam dos narradores, em todos os modos
+  (com opção de não desfocar).
 
 ### ✎ Editar corte
 Uma janela só, com a prévia 9:16 ao vivo.
 - **⏱ Tempo**: 1 minuto de folga antes e depois, com alças arrastáveis.
 - **⛶ Enquadramento**: recorte manual, webcam + jogo, ou a área da transmissão.
+  - **Zoom** em cada parte: botões + / − ou a rodinha do mouse.
+  - Shift estica sem mudar o tamanho da webcam ou do jogo no vídeo.
+- **Layout por corte**: troca na hora dentro da janela (ex.: Rosto centralizado ↔ Gameplay + webcam).
+- **🔊 Volume do app** na prévia e na edição, sem mexer no volume do Windows.
 - **💬 Legendas automáticas animadas**
   - Vários modelos prontos, palavra por palavra no ritmo da voz.
   - Estilo completo: fonte, cores, contorno, sombra, caixa arredondada e brilho.
