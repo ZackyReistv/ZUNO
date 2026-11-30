@@ -67,10 +67,11 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
 - **Vídeos e lives finalizadas**
   - Escolha um vídeo do PC ou cole o link (vídeo, replay ou live).
   - Ao colar o link, o ZUNO mostra as **resoluções que o vídeo tem** (4K, 1080p, 720p, 480p…),
-    com o tamanho de cada uma, para você escolher.
+    com o tamanho de cada uma, para você escolher, e a **capa do vídeo** para conferir que é o certo.
   - Se a live ainda estiver no ar, dá para pegar só os **últimos N minutos**.
 - **Acompanhamento de lives**
   - **Pesquise lives no ar** no YouTube, na Twitch e no Kick.
+  - A lista mostra a **capa** de cada live.
   - Acompanhe **até 4 ao mesmo tempo**: o ZUNO **exporta os cortes sozinho** enquanto elas acontecem.
 - **Só a voz do streamer**
   - Separa a voz dele das vozes do jogo e dos NPCs.
@@ -107,8 +108,11 @@ Uma janela só, com a prévia 9:16 ao vivo.
   - Estilo completo: fonte, cores, contorno, sombra, caixa arredondada e brilho.
 - **🅣 Textos** (gancho/título) e **🖼 Imagens** (logo/marca d'água), arrastáveis na prévia.
 - **Linha do tempo de precisão** com a forma de onda do áudio.
+- **Ctrl+Z desfaz** qualquer alteração (Ctrl+Y refaz).
 
 ### ⚙ Feito para qualquer PC
+- **💾 Escolha o disco** onde o ZUNO fica (C, D, F…) e deixe o disco C livre.
+- **Limpeza automática** de arquivos inúteis e repetidos ao fechar e ao abrir o app.
 - Usa a placa de vídeo para exportar rápido; sem placa compatível, usa o processador.
 - **Desempenho Equilibrado** deixa você jogar ou transmitir enquanto o app trabalha.
 - A interface **se ajusta ao monitor**: do notebook 1366×768 ao 4K.
