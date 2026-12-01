@@ -80,6 +80,18 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
   - IA de visão reconhece cenas marcantes: tiroteio, perseguição, explosão, assalto, polícia, falha…
   - Evita tédio: menu, mapa, carregamento.
   - Lê a **expressão facial**, o **movimento do corpo** e a **reação** do streamer.
+- **Nota viral e o seu gosto**
+  - Cada corte ganha uma **nota de 0 a 100**; marque 👍/👎 e o ZUNO aprende o que você gosta.
+  - Usa o **"Mais repetidos" do YouTube**, o **chat do replay** e os clipes da Twitch para achar o que o
+    público mais curtiu — até em vídeo aberto do PC, se ele estiver no YouTube.
+  - **Descobre o jogo sozinho** (Fortnite, Free Fire, GTA, Valorant, LoL, CS2, Minecraft…) e lê o texto da tela
+    (abates, vitória, lobby).
+- **Cortes com nexo**
+  - Deixa de fora o **bastidor**: propaganda, pedido de like, papo com o chat ou com a produção, sorteio,
+    anúncio, despedida da live.
+  - **Live em call**: separa a conversa com os amigos dos lances do jogo.
+  - **Campeonatos e co-streams**: a narração e a torcida apontam o lance decisivo; entrevistas ficam de fora.
+  - Cada corte sai com a **duração que você escolheu** (30s, 1min, 1m30s…).
 - **Layouts**
   - *Rosto centralizado*: segue quem fala, com cortes secos.
   - *Gameplay + webcam*: webcam em cima e jogo embaixo.
