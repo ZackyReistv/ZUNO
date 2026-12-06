@@ -57,7 +57,7 @@ Uma placa de vídeo NVIDIA, AMD ou Intel deixa a exportação bem mais rápida (
 
 **Para remover:** apague o `ZUNO.exe` e a pasta `%LOCALAPPDATA%\ZUNO`.
 
-**Deu problema ou ficou lento?** No painel ATIVIDADE, clique em **Abrir pasta de logs** e mande os
+**Deu problema ou ficou lento?** Em **Configurações › Atividade**, clique em **Abrir pasta de logs** e mande os
 arquivos para quem te passou o ZUNO. Eles mostram o PC, os tempos de cada etapa e os erros.
 O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
 
@@ -68,7 +68,8 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
   - Escolha um vídeo do PC ou cole o link (vídeo, replay ou live).
   - Ao colar o link, o ZUNO mostra as **resoluções que o vídeo tem** (4K, 1080p, 720p, 480p…),
     com o tamanho de cada uma, para você escolher, e a **capa do vídeo** para conferir que é o certo.
-  - Se a live ainda estiver no ar, dá para pegar só os **últimos N minutos**.
+  - Se a live ainda estiver no ar (YouTube, Twitch ou Kick), dá para pegar só os **últimos N minutos** (até 8 h).
+  - **Buscar só sobre…**: digite um tema e o ZUNO procura os cortes que falam dele.
 - **Acompanhamento de lives**
   - **Pesquise lives no ar** no YouTube, na Twitch e no Kick.
   - A lista mostra a **capa** de cada live.
@@ -92,9 +93,16 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
   - **Live em call**: separa a conversa com os amigos dos lances do jogo.
   - **Campeonatos e co-streams**: a narração e a torcida apontam o lance decisivo; entrevistas ficam de fora.
   - Cada corte sai com a **duração que você escolheu** (30s, 1min, 1m30s…).
+  - **Começa e termina em frase inteira**: não abre no meio da fala nem fecha numa pergunta sem resposta;
+    troca de cena e tela preta ficam fora das bordas.
+  - **Gancho antes** (opcional): o pico do corte aparece primeiro e depois o corte inteiro.
+  - **Dividir em partes**: transforma um momento longo numa série (Parte 1, Parte 2…).
 - **Layouts**
   - *Rosto centralizado*: segue quem fala, com cortes secos.
-  - *Gameplay + webcam*: webcam em cima e jogo embaixo.
+  - *Gameplay + webcam*: webcam em cima e jogo embaixo — com opção de manter o **HUD do jogo** (minimapa,
+    estrelas) no canto.
+  - *Só gameplay*, *Gameplay + webcam (baixo)* e *Tela dividida*.
+- **Volume padrão das redes** (opcional): todos os cortes saem no mesmo volume (−14 LUFS).
 
 ### ⚽ Esportes
 Futebol, basquete, tênis, golfe, vôlei e outros.
@@ -108,18 +116,24 @@ Futebol, basquete, tênis, golfe, vôlei e outros.
   (com opção de não desfocar).
 
 ### ✎ Editar corte
-Uma janela só, com a prévia 9:16 ao vivo.
+Abre dentro da própria janela, com a prévia 9:16 ao vivo, player e tela cheia.
 - **⏱ Tempo**: 1 minuto de folga antes e depois, com alças arrastáveis.
 - **⛶ Enquadramento**: recorte manual, webcam + jogo, ou a área da transmissão.
   - **Zoom** em cada parte: botões + / − ou a rodinha do mouse.
   - Shift estica sem mudar o tamanho da webcam ou do jogo no vídeo.
+  - **Mover livremente**: cada parte (jogo, webcam) vira uma camada para mover, aumentar e esticar como num
+    editor de vídeo, com guias e fundo preto ou desfocado.
 - **Layout por corte**: troca na hora dentro da janela (ex.: Rosto centralizado ↔ Gameplay + webcam).
 - **🔊 Volume do app** na prévia e na edição, sem mexer no volume do Windows.
 - **💬 Legendas automáticas animadas**
   - Vários modelos prontos, palavra por palavra no ritmo da voz.
   - Estilo completo: fonte, cores, contorno, sombra, caixa arredondada e brilho.
-- **🅣 Textos** (gancho/título) e **🖼 Imagens** (logo/marca d'água), arrastáveis na prévia.
-- **Linha do tempo de precisão** com a forma de onda do áudio.
+  - Não repete a legenda que o próprio jogo já mostra na tela.
+- **🅣 Textos** (gancho/título, com **Gancho da IA** em um clique) e **🖼 Imagens** (logo/marca d'água),
+  arrastáveis na prévia.
+- **Linha do tempo de precisão** com a forma de onda do áudio, **tesoura** (divide o corte) e **lixeira**.
+- **Prévia com player próprio**: clique na linha do tempo para pular, arraste para procurar; na tela cheia a
+  barra de player tem tocar/pausar, tempo, linha do tempo e volume.
 - **Ctrl+Z desfaz** qualquer alteração (Ctrl+Y refaz).
 
 ### ⚙ Feito para qualquer PC
