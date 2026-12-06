@@ -134,7 +134,11 @@ Abre dentro da própria janela, com a prévia 9:16 ao vivo, player e tela cheia.
 - **Linha do tempo de precisão** com a forma de onda do áudio, **tesoura** (divide o corte) e **lixeira**.
 - **Prévia com player próprio**: clique na linha do tempo para pular, arraste para procurar; na tela cheia a
   barra de player tem tocar/pausar, tempo, linha do tempo e volume.
+- **Reproduzir vídeo** (com a folga) e **Reproduzir corte** (só o trecho do corte) embaixo da prévia, e botão
+  **Salvar** no topo.
 - **Ctrl+Z desfaz** qualquer alteração (Ctrl+Y refaz).
+- Na lista de cortes: **Selecionar todos / Desmarcar todos** junto de *Exportar selecionados*, e o título do corte
+  aparece em cima da prévia.
 
 ### ⚙ Feito para qualquer PC
 - **💾 Escolha o disco** onde o ZUNO fica (C, D, F…) e deixe o disco C livre.
