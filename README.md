@@ -140,6 +140,12 @@ Abre dentro da própria janela, com a prévia 9:16 ao vivo, player e tela cheia.
 - Na lista de cortes: **Selecionar todos / Desmarcar todos** junto de *Exportar selecionados*, e o título do corte
   aparece em cima da prévia.
 
+### 📥 Downloads
+- Uma aba para cada rede: **YouTube, TikTok, Instagram, Facebook, X (Twitter) e Reddit**.
+- **MP4** em todas as qualidades que o vídeo tiver ou **MP3** (96 a 320 kbps) com título, autor e capa no arquivo.
+- **YouTube: baixar a thumbnail** na maior resolução disponível (referência de thumbs).
+- Só posts públicos: o que a rede não libera sem login (comum no Instagram e no Reddit) não é baixado.
+
 ### ⚙ Feito para qualquer PC
 - **💾 Escolha o disco** onde o ZUNO fica (C, D, F…) e deixe o disco C livre.
 - **Limpeza automática** de arquivos inúteis e repetidos ao fechar e ao abrir o app.
