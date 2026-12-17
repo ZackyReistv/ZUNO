@@ -66,8 +66,8 @@ O seu nome de usuário do Windows não aparece, e nada é enviado sozinho.
 ### 🎮 Gameplay
 - **Vídeos e lives finalizadas**
   - Escolha um vídeo do PC ou cole o link (vídeo, replay ou live).
-  - Ao colar o link, o ZUNO mostra as **resoluções que o vídeo tem** (4K, 1080p, 720p, 480p…),
-    com o tamanho de cada uma, para você escolher, e a **capa do vídeo** para conferir que é o certo.
+  - Cole o link e escolha **Qualidade** logo acima dele. O ZUNO mostra as resoluções disponíveis e estima o tamanho do download quando possível.
+  - A escolha fica salva por aba e também está disponível em **Esportes**. Ela controla o vídeo usado na análise. O formato do corte é definido no editor.
   - Se a live ainda estiver no ar (YouTube, Twitch ou Kick), dá para pegar só os **últimos N minutos** (até 8 h).
   - **Buscar só sobre…**: digite um tema e o ZUNO procura os cortes que falam dele.
 - **Acompanhamento de lives**
